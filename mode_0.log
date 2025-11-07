@@ -1,0 +1,73 @@
+Enter a  mode:
+For generate data and run     - 0
+For unit-tests                - 1
+For fixed iteration test      - 2
+For read from file and run    - 3
+0
+Enter the number of columns 6
+Enter the wait time (in nanoseconds) for producer : 500
+Enter the threshold value (0-255): 34
+Priority set to HIGH.
+[PRODUCER] Starting Data Generation Block.
+[CONSUMER] Starting Filter & Threshold Block.
+
+--- Processing Output (Threshold: 34) ---
+[CONSUMER] Loop: [1000000] --- Average duraton[464] ns timeout_count[27891]
+[CONSUMER] Loop: [2000000] --- Average duraton[463] ns timeout_count[55456]
+[CONSUMER] Loop: [3000000] --- Average duraton[464] ns timeout_count[84485]
+[PRODUCER] Timeout : 700ns Timeout count : 10000
+[CONSUMER] Loop: [4000000] --- Average duraton[464] ns timeout_count[114406]
+[CONSUMER] Loop: [5000000] --- Average duraton[464] ns timeout_count[143011]
+[CONSUMER] Loop: [6000000] --- Average duraton[465] ns timeout_count[172083]
+[PRODUCER] Timeout : 600ns Timeout count : 20000
+[CONSUMER] Loop: [7000000] --- Average duraton[466] ns timeout_count[201658]
+[CONSUMER] Loop: [8000000] --- Average duraton[465] ns timeout_count[231661]
+[PRODUCER] Timeout : 700ns Timeout count : 30000
+[CONSUMER] Loop: [9000000] --- Average duraton[466] ns timeout_count[261289]
+[CONSUMER] Loop: [10000000] --- Average duraton[465] ns timeout_count[290302]
+[CONSUMER] Loop: [11000000] --- Average duraton[465] ns timeout_count[319788]
+[PRODUCER] Timeout : 600ns Timeout count : 40000
+[CONSUMER] Loop: [12000000] --- Average duraton[465] ns timeout_count[349738]
+[CONSUMER] Loop: [13000000] --- Average duraton[465] ns timeout_count[379314]
+[CONSUMER] Loop: [14000000] --- Average duraton[464] ns timeout_count[409347]
+[CONSUMER] Loop: [15000000] --- Average duraton[464] ns timeout_count[438561]
+[PRODUCER] Timeout : 600ns Timeout count : 50000
+[CONSUMER] Loop: [16000000] --- Average duraton[464] ns timeout_count[468377]
+[CONSUMER] Loop: [17000000] --- Average duraton[464] ns timeout_count[497655]
+[CONSUMER] Loop: [18000000] --- Average duraton[464] ns timeout_count[527085]
+[CONSUMER] Loop: [19000000] --- Average duraton[464] ns timeout_count[556926]
+[PRODUCER] Timeout : 600ns Timeout count : 60000
+[CONSUMER] Loop: [20000000] --- Average duraton[464] ns timeout_count[586913]
+[CONSUMER] Loop: [21000000] --- Average duraton[464] ns timeout_count[616592]
+[CONSUMER] Loop: [22000000] --- Average duraton[464] ns timeout_count[645567]
+[PRODUCER] Timeout : 700ns Timeout count : 70000
+[CONSUMER] Loop: [23000000] --- Average duraton[464] ns timeout_count[675872]
+[CONSUMER] Loop: [24000000] --- Average duraton[464] ns timeout_count[705131]
+[CONSUMER] Loop: [25000000] --- Average duraton[463] ns timeout_count[734280]
+[CONSUMER] Loop: [26000000] --- Average duraton[463] ns timeout_count[763661]
+[PRODUCER] Timeout : 600ns Timeout count : 80000
+[CONSUMER] Loop: [27000000] --- Average duraton[463] ns timeout_count[792579]
+[CONSUMER] Loop: [28000000] --- Average duraton[463] ns timeout_count[821706]
+[CONSUMER] Loop: [29000000] --- Average duraton[463] ns timeout_count[851058]
+[CONSUMER] Loop: [30000000] --- Average duraton[463] ns timeout_count[880186]
+[PRODUCER] Timeout : 700ns Timeout count : 90000
+[CONSUMER] Loop: [31000000] --- Average duraton[463] ns timeout_count[908997]
+[CONSUMER] Loop: [32000000] --- Average duraton[463] ns timeout_count[937071]
+[CONSUMER] Loop: [33000000] --- Average duraton[463] ns timeout_count[966309]
+[PRODUCER] Timeout : 700ns Timeout count : 100000
+[CONSUMER] Loop: [34000000] --- Average duraton[463] ns timeout_count[995955]
+[CONSUMER] Loop: [35000000] --- Average duraton[463] ns timeout_count[1025098]
+[CONSUMER] Loop: [36000000] --- Average duraton[463] ns timeout_count[1054597]
+[PRODUCER] Timeout : 700ns Timeout count : 110000
+[CONSUMER] Loop: [37000000] --- Average duraton[464] ns timeout_count[1084003]
+[CONSUMER] Loop: [38000000] --- Average duraton[464] ns timeout_count[1113090]
+[CONSUMER] Loop: [39000000] --- Average duraton[464] ns timeout_count[1142923]
+[PRODUCER] Timeout : 700ns Timeout count : 120000
+[CONSUMER] Loop: [40000000] --- Average duraton[464] ns timeout_count[1172707]
+[CONSUMER] Loop: [41000000] --- Average duraton[464] ns timeout_count[1201480]
+[CONSUMER] Loop: [42000000] --- Average duraton[464] ns timeout_count[1230330]
+[PRODUCER] Timeout : 900ns Timeout count : 130000
+[CONSUMER] Loop: [43000000] --- Average duraton[464] ns timeout_count[1259811]
+[CONSUMER] Loop: [44000000] --- Average duraton[464] ns timeout_count[1288583]
+[CONSUMER] Loop: [45000000] --- Average duraton[464] ns timeout_count[1317222]
+[PRODUCER] Timeout : 600ns Timeout count : 140000
